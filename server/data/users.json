@@ -1,0 +1,18 @@
+[
+  {
+    "id": "3e10cdc6-1b75-462b-bac4-1e1779676162",
+    "username": "a123",
+    "emoji": "🐱",
+    "createdAt": "2026-06-09T06:23:34.273Z",
+    "wins": 2,
+    "losses": 2
+  },
+  {
+    "id": "03da2704-7f62-446e-aada-38fe2a0a91df",
+    "username": "b123",
+    "emoji": "🦊",
+    "createdAt": "2026-06-09T06:23:49.802Z",
+    "wins": 2,
+    "losses": 2
+  }
+]

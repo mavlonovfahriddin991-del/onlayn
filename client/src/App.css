@@ -1,0 +1,98 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #0d1117;
+  color: #e6edf3;
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+/* AUTH */
+.auth-container { display:flex; align-items:center; justify-content:center; min-height:100vh; }
+.auth-card { background:#161b22; border:1px solid #30363d; border-radius:16px; padding:40px; width:380px; }
+.auth-title { text-align:center; font-size:28px; margin-bottom:24px; }
+.auth-input {
+  width:100%; padding:12px 16px; background:#0d1117;
+  border:1px solid #30363d; border-radius:8px; color:#e6edf3;
+  font-size:16px; margin-bottom:16px; outline:none;
+}
+.auth-input:focus { border-color:#58a6ff; }
+.auth-btn {
+  width:100%; padding:12px; background:#238636; border:none;
+  border-radius:8px; color:#fff; font-size:16px; font-weight:600;
+  cursor:pointer; transition:background 0.2s;
+}
+.auth-btn:hover { background:#2ea043; }
+.auth-btn:disabled { opacity:0.5; cursor:not-allowed; }
+.error-msg { color:#f85149; margin-bottom:12px; font-size:14px; }
+
+/* TABS */
+.tab-row { display:flex; gap:8px; margin-bottom:20px; }
+.tab-btn {
+  flex:1; padding:10px; background:#161b22; border:1px solid #30363d;
+  border-radius:8px; color:#8b949e; cursor:pointer; font-size:14px; transition:all 0.2s;
+}
+.tab-btn.active { background:#21262d; border-color:#58a6ff; color:#58a6ff; }
+
+/* EMOJI */
+.emoji-picker { margin-bottom:16px; }
+.emoji-grid { display:flex; flex-wrap:wrap; gap:6px; }
+.emoji-btn {
+  width:40px; height:40px; background:#21262d; border:2px solid transparent;
+  border-radius:8px; font-size:20px; cursor:pointer; transition:all 0.15s;
+}
+.emoji-btn.selected { border-color:#58a6ff; background:#0d2137; }
+.emoji-btn:hover { background:#30363d; }
+
+/* LOBBY */
+.lobby-container { max-width:700px; margin:0 auto; padding:24px; }
+.lobby-header { display:flex; align-items:center; gap:12px; margin-bottom:20px; flex-wrap:wrap; }
+.lobby-title { font-size:22px; font-weight:700; flex:1; }
+.user-badge { background:#21262d; padding:6px 12px; border-radius:20px; font-size:14px; }
+.conn-dot { font-size:13px; }
+.logout-btn {
+  padding:6px 14px; background:#21262d; border:1px solid #30363d;
+  border-radius:8px; color:#e6edf3; cursor:pointer; font-size:13px;
+}
+.logout-btn:hover { background:#30363d; }
+
+.users-list, .stats-list { background:#161b22; border:1px solid #30363d; border-radius:12px; padding:16px; }
+.user-row { display:flex; align-items:center; gap:10px; padding:10px 8px; border-bottom:1px solid #21262d; }
+.user-row:last-child { border-bottom:none; }
+.user-emoji { font-size:22px; }
+.user-name { font-size:15px; font-weight:600; }
+.status-badge { font-size:12px; padding:3px 8px; border-radius:12px; }
+.status-badge.free { background:#1a2e1a; color:#22c55e; }
+.status-badge.ingame { background:#2e1a1a; color:#f85149; }
+.invite-btn {
+  padding:6px 14px; border:none; border-radius:8px;
+  font-size:13px; font-weight:600; cursor:pointer;
+}
+.invite-btn.pvp { background:#b91c1c; color:#fff; }
+.invite-btn.pvp:hover { background:#dc2626; }
+.invite-btn.coop { background:#15803d; color:#fff; }
+.invite-btn.coop:hover { background:#16a34a; }
+
+.stat-row { display:flex; align-items:center; gap:10px; padding:10px 8px; border-bottom:1px solid #21262d; }
+.stat-row:last-child { border-bottom:none; }
+.stat-rank { color:#8b949e; font-size:14px; width:28px; }
+
+/* INVITE MODAL */
+.invite-modal {
+  position:fixed; inset:0; background:rgba(0,0,0,0.7);
+  display:flex; align-items:center; justify-content:center; z-index:100;
+}
+.invite-card {
+  background:#161b22; border:1px solid #58a6ff;
+  border-radius:16px; padding:32px; text-align:center; max-width:360px;
+}
+
+/* GAME */
+.game-screen { display:flex; align-items:center; justify-content:center; min-height:100vh; background:#0d1117; }
+.game-canvas { display:block; border:1px solid #30363d; border-radius:8px; }
+
+/* RESULT */
+.result-screen { display:flex; align-items:center; justify-content:center; min-height:100vh; }
+.result-card { background:#161b22; border:1px solid #30363d; border-radius:20px; padding:48px; text-align:center; }
+.win-text { font-size:36px; color:#22c55e; margin-bottom:8px; }
+.lose-text { font-size:36px; color:#f85149; margin-bottom:8px; }

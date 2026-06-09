@@ -1,0 +1,60 @@
+[
+  {
+    "id": "0d90df77-d91a-49b1-ad87-ec9dd43d04d2",
+    "mode": "pvp",
+    "players": [
+      "b123",
+      "a123"
+    ],
+    "startedAt": "2026-06-09T06:23:55.854Z",
+    "status": "finished",
+    "winner": "a123",
+    "finishedAt": "2026-06-09T06:23:58.141Z"
+  },
+  {
+    "id": "02056ec2-c14b-4c2d-ad72-d37269f4f995",
+    "mode": "pvp",
+    "players": [
+      "b123",
+      "a123"
+    ],
+    "startedAt": "2026-06-09T06:24:05.974Z",
+    "status": "active",
+    "winner": null
+  },
+  {
+    "id": "0e5c445d-002f-44c0-ab69-7b6509d267df",
+    "mode": "coop",
+    "players": [
+      "a123",
+      "b123"
+    ],
+    "startedAt": "2026-06-09T06:24:55.254Z",
+    "status": "finished",
+    "winner": "enemies",
+    "finishedAt": "2026-06-09T06:25:00.704Z"
+  },
+  {
+    "id": "ddcf1507-9552-4a4c-8701-61243ef92959",
+    "mode": "pvp",
+    "players": [
+      "a123",
+      "b123"
+    ],
+    "startedAt": "2026-06-09T06:46:58.581Z",
+    "status": "finished",
+    "winner": "b123",
+    "finishedAt": "2026-06-09T06:47:00.414Z"
+  },
+  {
+    "id": "818b6ca8-947d-4047-867d-fa14829f4c33",
+    "mode": "pvp",
+    "players": [
+      "a123",
+      "b123"
+    ],
+    "startedAt": "2026-06-09T06:47:06.269Z",
+    "status": "active",
+    "winner": null
+  }
+]
